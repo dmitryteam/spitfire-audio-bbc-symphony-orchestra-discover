@@ -74,3 +74,4 @@ Yes. Copy the library folder to the new drive, then use the locate option in the
 BBC Symphony Orchestra Discover is a product of Spitfire Audio Holdings Ltd. VST3 is a trademark of Steinberg Media Technologies GmbH. Windows is a trademark of Microsoft Corporation. Sample content, installer, and licensing are handled by Spitfire Audio and its distribution partners.
 
 <!-- m:3b7f48993a -->
+
